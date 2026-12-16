@@ -1,0 +1,8 @@
+for liczba in range(2,50):
+    czy_pierwsza = True
+    for dzielnik in range(2, liczba):
+        if liczba % dzielnik == 0:
+            czy_pierwsza = False
+            break
+    if czy_pierwsza:
+        print(liczba)
